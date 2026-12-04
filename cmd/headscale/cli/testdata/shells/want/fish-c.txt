@@ -1,0 +1,327 @@
+LINE: headscale |
+  api	Authentication towards the headscale API
+  auth	Authentication of nodes to headscale
+  check	Check files offline: no server, no database, no prompt
+  completion	Print the completion script of a shell
+  debug	A health check and test tools
+  generate	Print a key, a config file or the pages made from the code
+  nodes	Manage nodes
+  policy	Read, check and replace the policy
+  serve	Run the control server
+  users	Manage users
+  version	Print the version
+LINE: headscale ve|
+  version	Print the version
+LINE: headscale api |
+  keys	Manage API keys
+  oauth-clients	Manage OAuth clients
+  whoami	Show who the server sees calling
+LINE: headscale debug h|
+  health	Check that the server is healthy
+LINE: headscale completion |
+  bash
+  fish
+  powershell
+  zsh
+LINE: headscale completion z|
+  zsh
+LINE: headscale completion bash |
+  (none)
+LINE: headscale -|
+  --config	Config file
+  --help	Show this help
+  --output	Output format: json (the API object)
+  --version	Print the version line
+LINE: headscale version -|
+  --config	Config file
+  --help	Show this help
+  --output	Output format: json
+LINE: headscale version --|
+  --config	Config file
+  --help	Show this help
+  --output	Output format: json
+LINE: headscale version -c|
+  -c	Config file
+LINE: headscale api whoami --|
+  --config	Config file
+  --help	Show this help
+  --output	Output format: json (the API object)
+LINE: headscale -o |
+  json
+LINE: headscale -o=|
+  -o=json
+LINE: headscale --output=j|
+  --output=json
+LINE: headscale debug health -o |
+  json
+LINE: headscale version --output=|
+  --output=json
+LINE: headscale -c |
+  config.yaml
+  policy.hujson
+LINE: headscale --config=|
+  --config=config.yaml
+  --config=policy.hujson
+LINE: headscale version --config |
+  config.yaml
+  policy.hujson
+LINE: headscale -o json -c x debug health --|
+  --help	Show this help
+LINE: headscale version -o json --|
+  --config	Config file
+  --help	Show this help
+LINE: headscale -c -o |
+  api	Authentication towards the headscale API
+  auth	Authentication of nodes to headscale
+  check	Check files offline: no server, no database, no prompt
+  completion	Print the completion script of a shell
+  debug	A health check and test tools
+  generate	Print a key, a config file or the pages made from the code
+  nodes	Manage nodes
+  policy	Read, check and replace the policy
+  serve	Run the control server
+  users	Manage users
+  version	Print the version
+LINE: headscale -c x ve|
+  version	Print the version
+LINE: headscale nodez |
+  api	Authentication towards the headscale API
+  auth	Authentication of nodes to headscale
+  check	Check files offline: no server, no database, no prompt
+  completion	Print the completion script of a shell
+  debug	A health check and test tools
+  generate	Print a key, a config file or the pages made from the code
+  nodes	Manage nodes
+  policy	Read, check and replace the policy
+  serve	Run the control server
+  users	Manage users
+  version	Print the version
+LINE: headscale versoin --|
+  --config	Config file
+  --help	Show this help
+  --output	Output format: json (the API object)
+  --version	Print the version line
+LINE: headscale version --bogus --|
+  --config	Config file
+  --help	Show this help
+  --output	Output format: json
+LINE: headscale completion bash -c|
+  (none)
+LINE: headscale users |
+  create	Create a local user
+  delete	Delete a user with its keys
+  get	Show one user
+  list	List the users
+  set	Change a local user
+LINE: headscale users list --|
+  --columns	Columns to show: a list, or +name and -name to change the default
+  --config	Config file
+  --filter	Keep the rows that match; may be repeated
+  --help	Show this help
+  --list-columns	List the columns, the API field behind each, and exit
+  --output	Output format: json (the API object)
+  --sort	Column to sort by; -name sorts in reverse
+LINE: headscale users list --columns id,na|
+  id,name
+  id,name.
+LINE: headscale users list --columns +lo|
+  +login-name
+LINE: headscale users list --sort -co|
+  -count
+LINE: headscale users list --filter=pro|
+  --filter=profile-pic-url
+  --filter=provider
+  --filter=provider-id
+LINE: headscale users set alice --|
+  --config	Config file
+  --display-name	New display name; "" clears it
+  --email	New email address; "" clears it
+  --help	Show this help
+  --name	New username
+  --output	Output format: json (the API object)
+  --picture-url	New profile picture URL; "" clears it
+LINE: headscale -h ve|
+  version	Print the version
+LINE: headscale --version |
+  api	Authentication towards the headscale API
+  auth	Authentication of nodes to headscale
+  check	Check files offline: no server, no database, no prompt
+  completion	Print the completion script of a shell
+  debug	A health check and test tools
+  generate	Print a key, a config file or the pages made from the code
+  nodes	Manage nodes
+  policy	Read, check and replace the policy
+  serve	Run the control server
+  users	Manage users
+  version	Print the version
+LINE: headscale no|
+  nodes	Manage nodes
+LINE: headscale nodes |
+  delete	Delete a node
+  expire	Log a node out
+  get	Show one node
+  list	List the nodes
+  routes	Manage the routes of a node
+  set	Change the name or expiry of a node
+  tags	Manage the tags of a node
+  update-client	Ask a node to update its Tailscale client
+LINE: headscale nodes routes ap|
+  approve	Replace the enabled routes of a node
+LINE: headscale -c x no|
+  nodes	Manage nodes
+LINE: headscale nodes list --|
+  --columns	Columns to show: a list, or +name and -name to change the default
+  --config	Config file
+  --filter	Keep the rows that match; may be repeated
+  --help	Show this help
+  --list-columns	List the columns, the API field behind each, and exit
+  --output	Output format: json (the API object)
+  --sort	Column to sort by; -name sorts in reverse
+LINE: headscale nodes list -o |
+  json
+LINE: headscale nodes list --columns |
+  advertised-routes
+  auth-key
+  created
+  disco-key
+  enabled-routes
+  ephemeral
+  expiry
+  hostname
+  id
+  ip
+  last-seen
+  machine-key
+  name
+  node-key
+  online
+  os
+  owner
+  problems
+  public-ip
+  register-method
+  serving-routes
+  update-available
+  version
+LINE: headscale nodes list --columns id,na|
+  id,name
+  id,name.
+LINE: headscale nodes list --columns=id,na|
+  --columns=id,name
+  --columns=id,name.
+LINE: headscale nodes list --columns id,|
+  id,advertised-routes
+  id,auth-key
+  id,created
+  id,disco-key
+  id,enabled-routes
+  id,ephemeral
+  id,expiry
+  id,hostname
+  id,ip
+  id,last-seen
+  id,machine-key
+  id,name
+  id,node-key
+  id,online
+  id,os
+  id,owner
+  id,problems
+  id,public-ip
+  id,register-method
+  id,serving-routes
+  id,update-available
+  id,version
+LINE: headscale nodes list --sort la|
+  last-seen
+LINE: headscale nodes list --sort -la|
+  -last-seen
+LINE: headscale nodes list --filter=ow|
+  --filter=owner
+  --filter=owner.
+LINE: headscale policy set |
+  config.yaml
+  policy.hujson
+LINE: headscale check config |
+  config.yaml
+  policy.hujson
+LINE: headscale check policy |
+  config.yaml
+  policy.hujson
+LINE: headscale check |
+  all	Check the config and every file it points at
+  config	Check a config file
+  derp-map	Check a DERP map file
+  extra-records	Check an extra records file
+  policy	Check a policy file and run its tests
+LINE: headscale generate |
+  cli-reference	Print the reference page of the command line
+  config	Print a configuration file with every key
+  man	Print the man page
+  nixos-options	Print the NixOS options for services.headscale.settings
+  private-key	Print a new private key
+LINE: headscale serve --|
+  --config	Config file
+  --help	Show this help
+LINE: headscale nodes list |
+  (none)
+LINE: headscale nodes delete |
+  (none)
+LINE: headscale nodes rm --f|
+  --force	Do not ask
+LINE: headscale nodes list -o=|
+  -o=json
+LINE: headscale api oauth-clients create devices:core --tags tag:p|
+  (none)
+LINE: headscale api oauth-clients create devices:core --tags tag:ci,tag:p|
+  (none)
+LINE: headscale api oauth-clients create devices:core --|
+  --config	Config file
+  --description	What the client is for, shown by list and get
+  --help	Show this help
+  --output	Output format: json (the API object)
+  --tags	The tags the client may give its tokens, comma separated, each named in tagOwners of the policy
+LINE: headscale api oauth-clients create devices:core --t|
+  --tags	The tags the client may give its tokens, comma separated, each named in tagOwners of the policy
+LINE: headscale nodes list --config |
+  config.yaml
+  policy.hujson
+LINE: headscale nodes list --config=|
+  --config=config.yaml
+  --config=policy.hujson
+LINE: headscale nodes set 12 --name |
+  (none)
+LINE: headscale nodes routes |
+  clear	Remove all enabled routes of a node
+  list	List routes
+  set	Replace the enabled routes of a node
+LINE: headscale nodes list --s|
+  --sort	Column to sort by; -name sorts in reverse
+LINE: headscale nodes list -|
+  --columns	Columns to show: a list, or +name and -name to change the default
+  --config	Config file
+  --filter	Keep the rows that match; may be repeated
+  --help	Show this help
+  --list-columns	List the columns, the API field behind each, and exit
+  --output	Output format: json (the API object)
+  --sort	Column to sort by; -name sorts in reverse
+LINE: headscale nodes list -c|
+  -c	Config file
+LINE: headscale nodes list --bogus --l|
+  --list-columns	List the columns, the API field behind each, and exit
+LINE: headscale policy set --bogus |
+  config.yaml
+  policy.hujson
+LINE: headscale nodes list --sort id --s|
+  (none)
+LINE: headscale nodes list --filter id --f|
+  --filter	Keep the rows that match; may be repeated
+LINE: headscale nodes delete o |
+  (none)
+LINE: headscale nodes routes set 12 -- --|
+  (none)
+LINE: headscale nodes list --filter -ow|
+  (none)
+LINE: headscale nodes list --columns id,-ho|
+  id,-hostname
+  id,-hostname.
