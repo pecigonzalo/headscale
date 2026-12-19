@@ -1,0 +1,34 @@
+// Replay golden HuJSON captures under testdata/sshtest_results/*.hujson with
+// the checks of [runTesterCompat]. Skips are listed in
+// sshTesterSkipReasons with the engine gap each represents.
+
+package v2
+
+import (
+	"path/filepath"
+	"testing"
+
+	"github.com/stretchr/testify/require"
+)
+
+// sshTesterSkipReasons names the engine gap for each check where
+// headscale and upstream disagree, keyed <test_id>/<check>.
+var sshTesterSkipReasons = map[string]string{}
+
+func TestSSHTesterCompat(t *testing.T) {
+	t.Parallel()
+
+	files, err := filepath.Glob(filepath.Join("testdata", "sshtest_results", "*.hujson"))
+	require.NoError(t, err, "failed to glob test files")
+	require.NotEmpty(t, files, "no sshtest captures")
+
+	for _, file := range files {
+		c := readCapture(t, file)
+
+		t.Run(c.TestID, func(t *testing.T) {
+			t.Parallel()
+
+			runTesterCompat(t, c, sshTesterSkipReasons)
+		})
+	}
+}
